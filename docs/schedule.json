@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-11-23",
-  "week_end": "2026-11-29",
-  "last_updated": "2026-11-29T19:34:23.565782Z",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-07",
+  "last_updated": "2026-12-01T00:24:46.678493Z",
   "schedule": [
     {
       "day": "Sunday",
@@ -9,207 +9,202 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "[THEME] Harry Bartell Birthday",
+          "show": "Dragnet  \"Red Light Bandit\" From July 14th, 1949",
           "episode": ""
         },
         {
           "time": "12:00 AM",
-          "show": "Escape Red Mark 2/21/50",
+          "show": "Weekend Special...5/24/54",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Suspense 12/9/54",
+          "show": "Broadway's My Beat 9/15/51",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "The Whistler 4/28/48",
+          "show": "The Lineup 11/8/51",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Gunsmoke 8/19/56",
+          "show": "Police Headquarters 1932",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Broadway Is My Beat 3/13/52",
+          "show": "Sam Spade 9/12/48",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "Broadway Is My Beat 6/13/53",
+          "show": "Sherlock Holmes 6/23/47",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "The Falcon 6/20/51",
+          "show": "The Green Hornet 6/27/44",
           "episode": ""
         },
         {
           "time": "3:30 AM",
-          "show": "Have Gun, Will Travel's",
+          "show": "Frank Race 1/22/50",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Blind Courage 5/31/59",
+          "show": "Crime Classics From Nov. 18th, 1953",
           "episode": ""
         },
         {
-          "time": "4:00 AM",
-          "show": "First Nighter Program's 96th Anniv Two Episodes from 2/12/48 & 4/27/52",
+          "time": "4:30 AM",
+          "show": "Escape 10/15/50",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Damon Runyon 10/30/49",
+          "show": "Frontier Gentleman 2/16/58",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "Damon Runyon 8/22/50",
+          "show": "Have Gun, Will T 4/26/59",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Jack Benny Thanksgiving",
+          "show": "Adv. Of Philip Marlowe",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "How Gang Spent It 11/28/48",
+          "show": "Mexican Boat Ride 7/30/49",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "Turkey Killer Dream 11/30/47",
+          "show": "Johnny Dollar 9/28/58",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "Ostrich for Thanks 11/19/39",
+          "show": "Burns & Allen Show 2/14/46",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Duck Hunting 11/26/39",
+          "show": "Father Knows Best 9/13/51",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "[THEME] Howard Duff's Birthday As Sam Spade In \"The Kandy Tooth\" Jan. 1948",
-          "episode": ""
-        },
-        {
-          "time": "8:00 AM",
-          "show": "Sam Spade 6/20/48",
+          "show": "2 From Broadway's My Beat",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Frontier Fighters 1935",
+          "show": "\"Joey Croft\" 6/23/52",
+          "episode": ""
+        },
+        {
+          "time": "9:00 AM",
+          "show": "\"Frank Conroy\" 7/3/50",
+          "episode": ""
+        },
+        {
+          "time": "9:30 AM",
+          "show": "The Whistler 9/30/51",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "CBS Radio Workshop 6/8/56",
+          "show": "This Is Your FBI 2/23/51",
+          "episode": ""
+        },
+        {
+          "time": "10:00 AM",
+          "show": "Jack Benny Prgm 3/29/42",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "Academy Award Theatre's",
+          "show": "Fibber McGee/Molly 1/20/48",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "\"Devil & Miss Jones\" 10/23/46",
+          "show": "Michael Shayne 8/26/46",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "Jack Benny Program 4/18/43",
+          "show": "Escape \"Price Of The Head\" From Aug 7th, 1954",
           "episode": ""
         },
         {
           "time": "12:00 PM",
-          "show": "Vic & Sade 1/7/43",
-          "episode": ""
-        },
-        {
-          "time": "12:00 PM",
-          "show": "Family Theatre's",
-          "episode": ""
-        },
-        {
-          "time": "12:30 PM",
-          "show": "Thanksgiving 11/27/47",
+          "show": "Theatre Guild On The Air's 83rd Anniv \"Little Women\"",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Casey Crime 11/27/47",
+          "show": "Katharine Hepburn 12/23/45",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "The Life Of Riley 11/25/49",
+          "show": "Harris & Faye Show 11/12/50",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "Judy Canova Show 11/9/43",
+          "show": "Fibber McGee/Molly 1/29/54",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "X Minus One 12/26/57",
+          "show": "Escape 3/19/49",
           "episode": ""
         },
         {
           "time": "2:30 PM",
-          "show": "X Minus One 7/25/57",
+          "show": "Molle Mystery Thtre 10/12/45",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "Two From The Chase",
+          "show": "Two from Suspense",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "\"Dangerous Journey\" 12/7/52",
+          "show": "\"Black Curtain\" 12/2/43",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Thanksgiving Comedy",
+          "show": "The Six Shooter 4/29/54",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "\"Playboy\" 6/14/53",
+          "show": "\"Never See Me Again\" 9/5/46",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Life Of Riley 11/19/48",
+          "show": "Gunsmoke 2/26/46",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Our Miss Brooks  11/27/49",
+          "show": "Casey, Crime Photographer From Dec. 11th, 1947",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Great Gildersleeve 11/22/42",
-          "episode": ""
-        },
-        {
-          "time": "6:00 PM",
-          "show": "The Wonder Show 11/25/38",
+          "show": "Dragnet Big Badge 5/4/50",
           "episode": ""
         },
         {
@@ -219,57 +214,67 @@
         },
         {
           "time": "6:00 PM",
-          "show": "Burns & Allen 12/23/40 Pt 2",
+          "show": "Jack Benny 12/12/37 Pt 2",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Exploring/Unknown 12/21/47",
+          "show": "Mr. President 12/25/49",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "Mysterious Traveler 8/28/51",
+          "show": "Sam Spade 3/16/51",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Damon Runyon 9/19/50",
+          "show": "Weird Circle 5/28/44",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "[THEME] Ralph Bell Birthday",
-          "episode": ""
-        },
-        {
-          "time": "8:00 PM",
-          "show": "Mysterious Traveler 10/11/49",
+          "show": "Agnes Moorehead B-Day",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "CBS Radio Wrkshp 3/17/57",
+          "show": "Suspense 6/29/43",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "Gangbusters 12/11/48",
+          "show": "Suspense 1/4/59",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "CBS Radio Workshop 7/7/57",
+          "show": "Inner Sanctum 7/20/52",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Oct. 1956 Bob Bailey Stars In",
+          "show": "Mayor Of The Town 9/20/42",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "The Confidential Matter Harry Nile 10/12 2008",
+          "show": "Agnes Moorehead B-Day",
+          "episode": ""
+        },
+        {
+          "time": "10:30 PM",
+          "show": "Post Mortem 4/4/46",
+          "episode": ""
+        },
+        {
+          "time": "11:00 PM",
+          "show": "The Trap 6/16/49",
+          "episode": ""
+        },
+        {
+          "time": "11:30 PM",
+          "show": "Death Parade 2/15/51",
           "episode": ""
         }
       ]
@@ -280,127 +285,132 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Fred Allen Show (Hour) From June 21st, 1939 Lum and Abner (1/2 Hr) From Oct. 17th, 1948",
+          "show": "[THEME] Ezra Stone Birthday Spcl Aldrich Family Episodes",
+          "episode": ""
+        },
+        {
+          "time": "12:00 AM",
+          "show": "10/28/48 & 12/9/48",
+          "episode": ""
+        },
+        {
+          "time": "12:00 AM",
+          "show": "\"Make A Bet With Death\"",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Alan Young Show 8/28/45",
+          "show": "Escape Outer Limit 2/7/50",
+          "episode": ""
+        },
+        {
+          "time": "1:00 AM",
+          "show": "Susp - Vial Of Death 5/18/53",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Family Theatre's",
-          "episode": ""
-        },
-        {
-          "time": "2:30 AM",
-          "show": "Thanksgiving 11/27/47",
+          "show": "Theatre Guild On The Air's 83rd Anniv \"Little Women\"",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "Casey Crime 11/27/47",
+          "show": "Katharine Hepburn 12/23/45",
           "episode": ""
         },
         {
           "time": "3:30 AM",
-          "show": "The Life Of Riley 11/25/49",
+          "show": "Harris & Faye Show 11/12/50",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Judy Canova Show 11/9/43",
+          "show": "Fibber McGee/Molly 1/29/54",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Thanksgiving Comedies",
+          "show": "Colgate Sports News 89th From 4/17/43 & 1/4/46",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Harris & Faye 11/19/50",
+          "show": "Jack Carson Show 2/12/47",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Our Miss Brooks 11/19/50",
+          "show": "Harris & Faye Show 11/30/52",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "Father Knows Best 11/22/51",
+          "show": "Fibber McGee/Molly 6/13/44",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Abbott & Costello 11/25/43",
-          "episode": ""
-        },
-        {
-          "time": "6:00 AM",
-          "show": "[THEME] Harry Bartell Birthday",
-          "episode": ""
-        },
-        {
-          "time": "6:00 AM",
-          "show": "Escape Red Mark 2/21/50",
+          "show": "Dragnet  \"Red Light Bandit\" From July 14th, 1949",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "Suspense 12/9/54",
+          "show": "Broadway's My Beat 9/15/51",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "The Whistler 4/28/48",
+          "show": "The Lineup 11/8/51",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "Gunsmoke 8/19/56",
+          "show": "Police Headquarters 1932",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Geraldine Fitzgerald In",
+          "show": "Strange Wills 6/22/46",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Suspense 10/7/43",
+          "show": "Suspense 7/7/43",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "Suspense 6/15/44",
+          "show": "Michael Shayne 4/2/45",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "X Minus One 12/28/55",
+          "show": "The Black Museum with Orson Welles 10/21/52",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "X Minus One 2/6/57",
+          "show": "[THEME] Richard Crenna Birthday",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Harry Nile 6/10 2007 Sherlock Holmes 11/23 2003",
+          "show": "Our Miss Brooks 9/17/50",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "Philip Marlowe 9/10/49",
+          "show": "A Date With Judy 11/3/49",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "Mr. District Attorney From March 8th, 1953",
+          "show": "Great Gildersleeve 12/7/49",
+          "episode": ""
+        },
+        {
+          "time": "11:30 AM",
+          "show": "Suspense 10/16/56",
           "episode": ""
         },
         {
@@ -410,147 +420,142 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Family Theatre 11/27/47",
+          "show": "Jack Benny Program 12/26/43",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Lum and Abner 8/10/43",
+          "show": "Couple Next Door 1/2/59",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Mysterious Traveler 8/28/51",
+          "show": "Sam Spade 3/16/51",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Damon Runyon 9/19/50",
+          "show": "Weird Circle 5/28/44",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "[THEME] Ralph Bell Birthday",
-          "episode": ""
-        },
-        {
-          "time": "2:00 PM",
-          "show": "Mysterious Traveler 10/11/49",
+          "show": "Agnes Moorehead B-Day",
           "episode": ""
         },
         {
           "time": "2:30 PM",
-          "show": "CBS Radio Wrkshp 3/17/57",
+          "show": "Suspense 6/29/43",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "Gangbusters 12/11/48",
+          "show": "Suspense 1/4/59",
           "episode": ""
         },
         {
           "time": "3:30 PM",
-          "show": "CBS Radio Workshop 7/7/57",
+          "show": "Inner Sanctum 7/20/52",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "[THEME] Bob Readick Birthday",
+          "show": "Mayor Of The Town 9/20/42",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Suspense 11/6/60",
+          "show": "Mysterious Traveler 83rd",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Y.T. Johnny Dollar 2/12/61",
+          "show": "Most Famous...11/20/51",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Broadway's My Beat 8/25/49",
+          "show": "Strange...World 2/19/52",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Sherlock Holmes 1/13/47",
+          "show": "Man Who Vanished 7/6/48",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Harry Bartell in Escape's",
+          "show": "Strange Dr. Weird 1/2/45",
+          "episode": ""
+        },
+        {
+          "time": "6:00 PM",
+          "show": "Samuel Clemens Mark Twain",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Owl Creek Bridge 12/10/47",
+          "show": "B-Day Ford Theatre (10/5/47)",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "Escape 3/28/48",
+          "show": "..Yankee/King Arthurs Court",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Suspense 10/29/51",
+          "show": "\"Roughin' It\" 10/5/56",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Gunsmoke 2/5/55",
+          "show": "Frontier Fighters 1935",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Have Gun Will Travel 68th",
+          "show": "My Favorite Husband (Hour)",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "Debut Episode 11/23/58",
+          "show": "Liz Sells Dresses 10/16/48",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "In An Evil Time 5/24/59",
+          "show": "Liz's Birthday 11/25/50",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "The Lady 8/16/59",
+          "show": "Peter Chambers 7/13/54",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Gunsmoke 3/7/53",
+          "show": "Mr. & Mrs. North 1950s",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "[THEME] Boris Karloff Birthday",
-          "episode": ""
-        },
-        {
-          "time": "10:00 PM",
-          "show": "Inner Sanctum 10/23/45",
+          "show": "Murder By Experts 7/11/49",
           "episode": ""
         },
         {
           "time": "10:30 PM",
-          "show": "Suspense 1/25/45",
+          "show": "Suspense 1/27/44",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "Request Perform…2/3/46",
+          "show": "Murder By Experts 9/5/49",
           "episode": ""
         },
         {
           "time": "11:30 PM",
-          "show": "Behind The Mike 1/26/41",
+          "show": "Suspense (11/10/42)",
           "episode": ""
         }
       ]
@@ -561,152 +566,137 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Thanksgiving Comedy",
+          "show": "The Six Shooter 4/29/54",
           "episode": ""
         },
         {
           "time": "12:00 AM",
-          "show": "Great Gildersleeve 3/21/44",
+          "show": "Hopalong Cassidy 1/13/51",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Life Of Riley 11/19/48",
+          "show": "Gunsmoke 2/26/46",
+          "episode": ""
+        },
+        {
+          "time": "12:30 AM",
+          "show": "The Cisco Kid 3/10/53",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "Our Miss Brooks  11/27/49",
+          "show": "Casey, Crime Photographer From Dec. 11th, 1947",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Great Gildersleeve 11/22/42",
+          "show": "Dragnet Big Badge 5/4/50",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "The Wonder Show 11/25/38",
-          "episode": ""
-        },
-        {
-          "time": "2:00 AM",
-          "show": "Thanksgiving Comedy",
+          "show": "Whitfield Connor's B-Day",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "Great Gildersleeve 11/16/41",
+          "show": "Inheritance 5/16/54",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "Red Skelton Show 11/19/50",
+          "show": "Suspense 6/22/54",
           "episode": ""
         },
         {
           "time": "3:30 AM",
-          "show": "Father Knows Best 11/26/53",
+          "show": "Crime Classics 6/22/53",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "The Life Of Riley 11/19/44",
+          "show": "The Unexpected 9/19/48",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Jack Benny Thanksgiving",
+          "show": "Adv. Of Philip Marlowe",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "How Gang Spent It 11/28/48",
+          "show": "Mexican Boat Ride 7/30/49",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Turkey Killer Dream 11/30/47",
+          "show": "Johnny Dollar 9/28/58",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "Ostrich for Thanks 11/19/39",
+          "show": "Burns & Allen Show 2/14/46",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Duck Hunting 11/26/39",
+          "show": "Father Knows Best 9/13/51",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Jimmy Durante 11/26/47",
+          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Mar. 1956",
           "episode": ""
         },
         {
-          "time": "6:30 AM",
-          "show": "Life Of Riley 11/25/49",
-          "episode": ""
-        },
-        {
-          "time": "7:00 AM",
-          "show": "Let George Do It 11/20/50",
-          "episode": ""
-        },
-        {
-          "time": "7:30 AM",
-          "show": "Ray Bradbury's \"Screaming",
+          "time": "6:00 AM",
+          "show": "The LaMarr Matter Larry Albert as Harry Nile From Nov. 18th, 2007",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Woman\" from 11/25/48",
-          "episode": ""
-        },
-        {
-          "time": "8:00 AM",
-          "show": "Thanksgiving Comedy",
+          "show": "Two Hours Of Suspense",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Honest Harold 11/22/50",
+          "show": "10 Grand(Lucille Ball)6/22/44",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "The Aldrich Family 1952",
+          "show": "Pasteboard Box 1/17/46",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Abbott & Costello 11/25/48",
+          "show": "My Dear Niece 1/24/46",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "My Fave Husband 3/4/49",
+          "show": "Phobia 6/26/47",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "X Minus One 12/26/57",
+          "show": "Escape 3/19/49",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "X Minus One 7/25/57",
+          "show": "Molle Mystery Thtre 10/12/45",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "Two From The Chase",
+          "show": "Two from Suspense",
           "episode": ""
         },
         {
           "time": "12:00 PM",
-          "show": "\"Dangerous Journey\" 12/7/52",
+          "show": "\"Black Curtain\" 12/2/43",
           "episode": ""
         },
         {
@@ -716,12 +706,12 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Father Knows Best 11/22/51",
+          "show": "Harris & Faye 12/24/50",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "\"Playboy\" 6/14/53",
+          "show": "\"Never See Me Again\" 9/5/46",
           "episode": ""
         },
         {
@@ -731,112 +721,122 @@
         },
         {
           "time": "1:00 PM",
-          "show": "Pat Novak For Hire 5/14/49",
+          "show": "The Saint 3/4/51",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Broadway's My Beat 6/20/53",
+          "show": "Crime Club 4/10/47",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "[THEME] Howard Duff's Birthday As Sam Spade In \"The Kandy Tooth\" Jan. 1948",
-          "episode": ""
-        },
-        {
-          "time": "2:00 PM",
-          "show": "Sam Spade 6/20/48",
+          "show": "2 From Broadway's My Beat",
           "episode": ""
         },
         {
           "time": "2:30 PM",
-          "show": "Frontier Fighters 1935",
+          "show": "\"Joey Croft\" 6/23/52",
+          "episode": ""
+        },
+        {
+          "time": "3:00 PM",
+          "show": "\"Frank Conroy\" 7/3/50",
+          "episode": ""
+        },
+        {
+          "time": "3:30 PM",
+          "show": "The Whistler 9/30/51",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Martin & Lewis Show 6/23/53",
+          "show": "This Is Your FBI 2/23/51",
+          "episode": ""
+        },
+        {
+          "time": "4:00 PM",
+          "show": "Romance Of The Ranchos From Nov. 12th, 1941",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Best Of Jack Benny 7/7/57",
+          "show": "Have Gun, Will T…8/9/59",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "This Is Your FBI 8/31/51",
+          "show": "The Black Museum 7/8/52",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Defense Attorney (9/11/52) with Mercedes McCambridge",
+          "show": "Casey, Crime Photog..4/24/47",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Sherlock Holmes From July 24th, 2005",
+          "show": "2 Bergen & McCarthy",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Pursuit 10/2/51",
+          "show": "Gst: Walter Brennan 6/28/42",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "Escape 4/9/49",
+          "show": "Guest: Liberace 1/17/54",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Mystery Is My Hobby 1945",
+          "show": "Duffy's Tavern 12/14/51",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Thanksgiving Comedy",
+          "show": "Lum and Abner 10/7/42",
+          "episode": ""
+        },
+        {
+          "time": "8:00 PM",
+          "show": "Rex Stout's Nero Wolfe",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "The Aldrich Family 11/25/48",
+          "show": "Calculated Risk 1/19/51",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "Jack Benny Prgm 11/21/43",
+          "show": "Hasty Will 3/2/51",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "Jack Benny Prgm 11/27/46",
+          "show": "Slight Case Of Perjury 4/6/51",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Jeff Regan 11/20/48",
+          "show": "Frontier Fighters 1935",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Hopalong Cassidy Hour",
-          "episode": ""
-        },
-        {
-          "time": "10:30 PM",
-          "show": "Flying Outlaw 6/25/50",
+          "show": "Two From Gunsmoke",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "Shell Game 7/30/50",
+          "show": "\"Pretty Mama\" 11/11/56",
           "episode": ""
         },
         {
           "time": "11:30 PM",
-          "show": "Red Skelton Show 3/4/47",
+          "show": "\"Unwanted Deputy\" 5/3/59",
           "episode": ""
         }
       ]
@@ -847,137 +847,132 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "First Nighter Program's 96th Anniv Two Episodes from 2/12/48 & 4/27/52",
+          "show": "Crime Classics From Nov. 18th, 1953",
           "episode": ""
         },
         {
-          "time": "12:00 AM",
-          "show": "X Minus One 2/6/57",
+          "time": "12:30 AM",
+          "show": "Escape 10/15/50",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "Damon Runyon 10/30/49",
+          "show": "Frontier Gentleman 2/16/58",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Damon Runyon 8/22/50",
+          "show": "Have Gun, Will T 4/26/59",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Two From Green Hornet with Al Hodge 6/20/43 with Robert Hall 6/13/44",
+          "show": "Two from I Was A Communist For The FBI from 8/27/52 & 12/24/52",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "CBS Radio Workshop 9/8/57",
+          "show": "This Is Your FBI 4/6/45",
           "episode": ""
         },
         {
           "time": "3:30 AM",
-          "show": "Counterspy 10/18/49",
+          "show": "Big Town 3/1/49",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "[THEME] Boris Karloff Birthday",
-          "episode": ""
-        },
-        {
-          "time": "4:00 AM",
-          "show": "Inner Sanctum 10/23/45",
+          "show": "Murder By Experts 7/11/49",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Suspense 1/25/45",
+          "show": "Suspense 1/27/44",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Request Perform…2/3/46",
+          "show": "Murder By Experts 9/5/49",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "Behind The Mike 1/26/41",
+          "show": "Suspense (11/10/42)",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "CBS Radio Workshop 6/8/56",
+          "show": "\"Make A Bet With Death\"",
+          "episode": ""
+        },
+        {
+          "time": "6:00 AM",
+          "show": "Jack Benny Prgm 3/29/42",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "Academy Award Theatre's",
+          "show": "Fibber McGee/Molly 1/20/48",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "\"Devil & Miss Jones\" 10/23/46",
+          "show": "Michael Shayne 8/26/46",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "Jack Benny Program 4/18/43",
+          "show": "Escape \"Price Of The Head\" From Aug 7th, 1954",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Vic & Sade 1/7/43",
-          "episode": ""
-        },
-        {
-          "time": "8:00 AM",
-          "show": "[THEME] Bob Readick Birthday",
-          "episode": ""
-        },
-        {
-          "time": "8:00 AM",
-          "show": "Suspense 11/6/60",
+          "show": "Mysterious Traveler 83rd",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Y.T. Johnny Dollar 2/12/61",
+          "show": "Most Famous...11/20/51",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "Broadway's My Beat 8/25/49",
+          "show": "Strange...World 2/19/52",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Sherlock Holmes 1/13/47",
+          "show": "Man Who Vanished 7/6/48",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Have Gun Will Travel 68th",
+          "show": "Strange Dr. Weird 1/2/45",
+          "episode": ""
+        },
+        {
+          "time": "10:00 AM",
+          "show": "My Favorite Husband (Hour)",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "Debut Episode 11/23/58",
+          "show": "Liz Sells Dresses 10/16/48",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "In An Evil Time 5/24/59",
+          "show": "Liz's Birthday 11/25/50",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "The Lady 8/16/59",
+          "show": "Peter Chambers 7/13/54",
           "episode": ""
         },
         {
           "time": "12:00 PM",
-          "show": "Gunsmoke 3/7/53",
+          "show": "Mr. & Mrs. North 1950s",
           "episode": ""
         },
         {
@@ -987,102 +982,132 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Our Miss Brooks 11/27/49",
+          "show": "Big Town 12/21/37",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Superman 11/21/47 Pt 21",
+          "show": "Superman 11/24/47 Pt 22",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Nero Wolfe 1/26/51",
+          "show": "The Chase 5/31/53",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "The Saint 11/26/50",
+          "show": "Night Beat 5/8/52",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Oct. 1956 Bob Bailey Stars In",
+          "show": "Agnes Moorehead B-Day",
           "episode": ""
         },
         {
-          "time": "2:00 PM",
-          "show": "The Confidential Matter Harry Nile 10/12 2008",
+          "time": "2:30 PM",
+          "show": "Post Mortem 4/4/46",
+          "episode": ""
+        },
+        {
+          "time": "3:00 PM",
+          "show": "The Trap 6/16/49",
+          "episode": ""
+        },
+        {
+          "time": "3:30 PM",
+          "show": "Death Parade 2/15/51",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Broadway Is My Beat 3/13/52",
+          "show": "Weekend Special...5/24/54",
+          "episode": ""
+        },
+        {
+          "time": "4:00 PM",
+          "show": "Sam Spade 9/12/48",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Broadway Is My Beat 6/13/53",
+          "show": "Sherlock Holmes 6/23/47",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "The Falcon 6/20/51",
+          "show": "The Green Hornet 6/27/44",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Have Gun, Will Travel's",
+          "show": "Frank Race 1/22/50",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Blind Courage 5/31/59",
+          "show": "[THEME] Richard Crenna Birthday",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Harry Nile 6/10 2007 Sherlock Holmes 11/23 2003",
+          "show": "Our Miss Brooks 9/17/50",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Philip Marlowe 9/10/49",
+          "show": "A Date With Judy 11/3/49",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "Mr. District Attorney From March 8th, 1953",
+          "show": "Great Gildersleeve 12/7/49",
+          "episode": ""
+        },
+        {
+          "time": "7:30 PM",
+          "show": "Suspense 10/16/56",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Fred Allen Show (Hour) From June 21st, 1939 Lum and Abner (1/2 Hr) From Oct. 17th, 1948",
+          "show": "[THEME] Ezra Stone Birthday Spcl Aldrich Family Episodes",
+          "episode": ""
+        },
+        {
+          "time": "8:00 PM",
+          "show": "10/28/48 & 12/9/48",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "Alan Young Show 8/28/45",
+          "show": "Escape Outer Limit 2/7/50",
+          "episode": ""
+        },
+        {
+          "time": "9:00 PM",
+          "show": "Susp - Vial Of Death 5/18/53",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Geraldine Fitzgerald In",
+          "show": "Strange Wills 6/22/46",
           "episode": ""
         },
         {
           "time": "10:30 PM",
-          "show": "Suspense 10/7/43",
+          "show": "Suspense 7/7/43",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "Suspense 6/15/44",
+          "show": "Michael Shayne 4/2/45",
           "episode": ""
         },
         {
           "time": "11:30 PM",
-          "show": "X Minus One 12/28/55",
+          "show": "The Black Museum with Orson Welles 10/21/52",
           "episode": ""
         }
       ]
@@ -1093,147 +1118,142 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Thanksgiving Comedy",
-          "episode": ""
-        },
-        {
-          "time": "12:00 AM",
-          "show": "Woman\" from 11/25/48",
+          "show": "Two Hours Of Suspense",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Honest Harold 11/22/50",
+          "show": "10 Grand(Lucille Ball)6/22/44",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "The Aldrich Family 1952",
+          "show": "Pasteboard Box 1/17/46",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Abbott & Costello 11/25/48",
+          "show": "My Dear Niece 1/24/46",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "My Fave Husband 3/4/49",
+          "show": "Phobia 6/26/47",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "[THEME] Howard Duff's Birthday As Sam Spade In \"The Kandy Tooth\" Jan. 1948",
-          "episode": ""
-        },
-        {
-          "time": "2:00 AM",
-          "show": "Sam Spade 6/20/48",
+          "show": "2 From Broadway's My Beat",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "Frontier Fighters 1935",
+          "show": "\"Joey Croft\" 6/23/52",
+          "episode": ""
+        },
+        {
+          "time": "3:00 AM",
+          "show": "\"Frank Conroy\" 7/3/50",
+          "episode": ""
+        },
+        {
+          "time": "3:30 AM",
+          "show": "The Whistler 9/30/51",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "[THEME] Ralph Bell Birthday",
+          "show": "This Is Your FBI 2/23/51",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Mysterious Traveler 10/11/49",
+          "show": "Agnes Moorehead B-Day",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "CBS Radio Wrkshp 3/17/57",
+          "show": "Suspense 6/29/43",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Gangbusters 12/11/48",
+          "show": "Suspense 1/4/59",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "CBS Radio Workshop 7/7/57",
+          "show": "Inner Sanctum 7/20/52",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Harry Bartell in Escape's",
+          "show": "Mayor Of The Town 9/20/42",
+          "episode": ""
+        },
+        {
+          "time": "6:00 AM",
+          "show": "Samuel Clemens Mark Twain",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "Owl Creek Bridge 12/10/47",
+          "show": "B-Day Ford Theatre (10/5/47)",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "Escape 3/28/48",
+          "show": "..Yankee/King Arthurs Court",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "Suspense 10/29/51",
+          "show": "\"Roughin' It\" 10/5/56",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Gunsmoke 2/5/55",
+          "show": "Frontier Fighters 1935",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Thanksgiving Comedies",
+          "show": "Colgate Sports News 89th From 4/17/43 & 1/4/46",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Harris & Faye 11/19/50",
+          "show": "Jack Carson Show 2/12/47",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "Our Miss Brooks 11/19/50",
+          "show": "Harris & Faye Show 11/30/52",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Father Knows Best 11/22/51",
+          "show": "Fibber McGee/Molly 6/13/44",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Abbott & Costello 11/25/43",
-          "episode": ""
-        },
-        {
-          "time": "10:00 AM",
-          "show": "Thanksgiving Comedy",
+          "show": "The Six Shooter 4/29/54",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "Life Of Riley 11/19/48",
+          "show": "Gunsmoke 2/26/46",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "Our Miss Brooks  11/27/49",
+          "show": "Casey, Crime Photographer From Dec. 11th, 1947",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "Great Gildersleeve 11/22/42",
-          "episode": ""
-        },
-        {
-          "time": "12:00 PM",
-          "show": "The Wonder Show 11/25/38",
+          "show": "Dragnet Big Badge 5/4/50",
           "episode": ""
         },
         {
@@ -1243,142 +1263,127 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Jack Benny Program 11/26/44",
+          "show": "Great Gildersleeve 12/22/48",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Chandu Magician 12/10/48",
+          "show": "Chandu Magician 12/13/48",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Mysterious Traveler 8/28/51",
+          "show": "Sam Spade 3/16/51",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Damon Runyon 9/19/50",
+          "show": "Weird Circle 5/28/44",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "Thanksgiving Comedy",
+          "show": "Rex Stout's Nero Wolfe",
           "episode": ""
         },
         {
           "time": "2:30 PM",
-          "show": "The Aldrich Family 11/25/48",
+          "show": "Calculated Risk 1/19/51",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "Jack Benny Prgm 11/21/43",
+          "show": "Hasty Will 3/2/51",
           "episode": ""
         },
         {
           "time": "3:30 PM",
-          "show": "Jack Benny Prgm 11/27/46",
+          "show": "Slight Case Of Perjury 4/6/51",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Jeff Regan 11/20/48",
+          "show": "Frontier Fighters 1935",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Family Theatre's",
-          "episode": ""
-        },
-        {
-          "time": "4:30 PM",
-          "show": "Thanksgiving 11/27/47",
+          "show": "Theatre Guild On The Air's 83rd Anniv \"Little Women\"",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Casey Crime 11/27/47",
+          "show": "Katharine Hepburn 12/23/45",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "The Life Of Riley 11/25/49",
+          "show": "Harris & Faye Show 11/12/50",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Judy Canova Show 11/9/43",
+          "show": "Fibber McGee/Molly 1/29/54",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Jack Benny Thanksgiving",
+          "show": "Adv. Of Philip Marlowe",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "How Gang Spent It 11/28/48",
+          "show": "Mexican Boat Ride 7/30/49",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "Turkey Killer Dream 11/30/47",
+          "show": "Johnny Dollar 9/28/58",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Ostrich for Thanks 11/19/39",
+          "show": "Burns & Allen Show 2/14/46",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Duck Hunting 11/26/39",
+          "show": "Father Knows Best 9/13/51",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Thanksgiving Comedy",
+          "show": "Whitfield Connor's B-Day",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "Great Gildersleeve 11/16/41",
+          "show": "Inheritance 5/16/54",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "Red Skelton Show 11/19/50",
+          "show": "Suspense 6/22/54",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "Father Knows Best 11/26/53",
+          "show": "Crime Classics 6/22/53",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "The Life Of Riley 11/19/44",
+          "show": "The Unexpected 9/19/48",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Jimmy Durante 11/26/47",
+          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Mar. 1956",
           "episode": ""
         },
         {
-          "time": "10:30 PM",
-          "show": "Life Of Riley 11/25/49",
-          "episode": ""
-        },
-        {
-          "time": "11:00 PM",
-          "show": "Let George Do It 11/20/50",
-          "episode": ""
-        },
-        {
-          "time": "11:30 PM",
-          "show": "Ray Bradbury's \"Screaming",
+          "time": "10:00 PM",
+          "show": "The LaMarr Matter Larry Albert as Harry Nile From Nov. 18th, 2007",
           "episode": ""
         }
       ]
@@ -1389,142 +1394,137 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "CBS Radio Workshop 6/8/56",
+          "show": "Jack Benny Prgm 3/29/42",
           "episode": ""
         },
         {
           "time": "12:00 AM",
-          "show": "\"Dangerous Journey\" 12/7/52",
+          "show": "\"Black Curtain\" 12/2/43",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Academy Award Theatre's",
+          "show": "Fibber McGee/Molly 1/20/48",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "\"Playboy\" 6/14/53",
+          "show": "\"Never See Me Again\" 9/5/46",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "\"Devil & Miss Jones\" 10/23/46",
+          "show": "Michael Shayne 8/26/46",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Jack Benny Program 4/18/43",
+          "show": "Escape \"Price Of The Head\" From Aug 7th, 1954",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Vic & Sade 1/7/43",
+          "show": "Agnes Moorehead B-Day",
           "episode": ""
         },
         {
-          "time": "2:00 AM",
-          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Oct. 1956 Bob Bailey Stars In",
+          "time": "2:30 AM",
+          "show": "Post Mortem 4/4/46",
           "episode": ""
         },
         {
-          "time": "2:00 AM",
-          "show": "The Confidential Matter Harry Nile 10/12 2008",
+          "time": "3:00 AM",
+          "show": "The Trap 6/16/49",
+          "episode": ""
+        },
+        {
+          "time": "3:30 AM",
+          "show": "Death Parade 2/15/51",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Sherlock Holmes From July 24th, 2005",
+          "show": "Weekend Special...5/24/54",
+          "episode": ""
+        },
+        {
+          "time": "4:00 AM",
+          "show": "2 Bergen & McCarthy",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Pursuit 10/2/51",
+          "show": "Gst: Walter Brennan 6/28/42",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Escape 4/9/49",
+          "show": "Guest: Liberace 1/17/54",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "Mystery Is My Hobby 1945",
+          "show": "Duffy's Tavern 12/14/51",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "[THEME] Dragnet Marathon",
+          "show": "Lum and Abner 10/7/42",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Big Lily 6/14/53",
+          "show": "Romance Of The Ranchos From Nov. 12th, 1941",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "Big Steal 12/29/53",
+          "show": "Have Gun, Will T…8/9/59",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "Big Quack 10/12/50",
+          "show": "The Black Museum 7/8/52",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "Big Tie 4/12/55",
+          "show": "Casey, Crime Photog..4/24/47",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Joe Friday -  Black Friday",
+          "show": "Sam Spade 9/12/48",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Big Gamble 5/8/52",
+          "show": "Sherlock Holmes 6/23/47",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "Big Pug 5/18/50",
+          "show": "The Green Hornet 6/27/44",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Big Slip 9/22/53",
+          "show": "Frank Race 1/22/50",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Big Show 4/10/52",
-          "episode": ""
-        },
-        {
-          "time": "10:00 AM",
-          "show": "[THEME] Dragnet Marathon",
-          "episode": ""
-        },
-        {
-          "time": "10:00 AM",
-          "show": "Big Canaries 12/6/51",
-          "episode": ""
-        },
-        {
-          "time": "10:30 AM",
-          "show": "Big Watch 5/25/54",
+          "show": "Two from I Was A Communist For The FBI from 8/27/52 & 12/24/52",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "Big Poison 9/7/50",
+          "show": "This Is Your FBI 4/6/45",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "Big Chet 4/5/53",
+          "show": "Big Town 3/1/49",
           "episode": ""
         },
         {
@@ -1534,137 +1534,127 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Suspense 12/23/43",
+          "show": "This Is Your FBI 12/21/51",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Johnny Dollar 8/1/56 Pt 3",
+          "show": "Johnny Dollar 8/2/56 Pt 4",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Big Ben 3/15/51",
+          "show": "The Saint 3/4/51",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Big Convertible 6/28/55",
+          "show": "Crime Club 4/10/47",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "[THEME] Dragnet Marathon",
-          "episode": ""
-        },
-        {
-          "time": "2:00 PM",
-          "show": "Big In-Laws 8/23/51",
+          "show": "Crime Classics From Nov. 18th, 1953",
           "episode": ""
         },
         {
           "time": "2:30 PM",
-          "show": "Big Kill 3/2/50",
+          "show": "Escape 10/15/50",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "Big Odd 12/1/53",
+          "show": "Frontier Gentleman 2/16/58",
           "episode": ""
         },
         {
           "time": "3:30 PM",
-          "show": "Big Dream 3/29/53",
+          "show": "Have Gun, Will T 4/26/59",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Joe Friday -  Black Friday",
+          "show": "Murder By Experts 7/11/49",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Big Bomb 7/13/50",
+          "show": "Suspense 1/27/44",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Big Donation 6/12/52",
+          "show": "Murder By Experts 9/5/49",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Big Sucker 2/16/54",
+          "show": "Suspense (11/10/42)",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Big Smoke 2/22/53",
+          "show": "\"Make A Bet With Death\"",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "[THEME] Dragnet Marathon",
-          "episode": ""
-        },
-        {
-          "time": "6:00 PM",
-          "show": "Big Cad 8/17/54",
-          "episode": ""
-        },
-        {
-          "time": "6:30 PM",
-          "show": "Big Rip 4/19/53",
+          "show": "Two From Gunsmoke",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "Big Market 10/25/51",
+          "show": "\"Pretty Mama\" 11/11/56",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Big Limp 6/7/55",
+          "show": "\"Unwanted Deputy\" 5/3/59",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "[THEME] Harry Bartell Birthday",
+          "show": "Hopalong Cassidy 1/13/51",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Escape Red Mark 2/21/50",
+          "show": "Dragnet  \"Red Light Bandit\" From July 14th, 1949",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "Suspense 12/9/54",
+          "show": "The Cisco Kid 3/10/53",
+          "episode": ""
+        },
+        {
+          "time": "8:30 PM",
+          "show": "Broadway's My Beat 9/15/51",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "The Whistler 4/28/48",
+          "show": "The Lineup 11/8/51",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "Gunsmoke 8/19/56",
+          "show": "Police Headquarters 1932",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "X Minus One 12/26/57",
+          "show": "Escape 3/19/49",
           "episode": ""
         },
         {
           "time": "10:30 PM",
-          "show": "X Minus One 7/25/57",
+          "show": "Molle Mystery Thtre 10/12/45",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "Two From The Chase",
+          "show": "Two from Suspense",
           "episode": ""
         }
       ]
@@ -1675,82 +1665,97 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Harry Nile 6/10 2007 Sherlock Holmes 11/23 2003",
+          "show": "[THEME] Richard Crenna Birthday",
           "episode": ""
         },
         {
           "time": "12:00 AM",
-          "show": "Gunsmoke 2/5/55",
+          "show": "Our Miss Brooks 9/17/50",
+          "episode": ""
+        },
+        {
+          "time": "12:00 AM",
+          "show": "Frontier Fighters 1935",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Philip Marlowe 9/10/49",
+          "show": "A Date With Judy 11/3/49",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "Mr. District Attorney From March 8th, 1953",
+          "show": "Great Gildersleeve 12/7/49",
+          "episode": ""
+        },
+        {
+          "time": "1:30 AM",
+          "show": "Suspense 10/16/56",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Geraldine Fitzgerald In",
+          "show": "Strange Wills 6/22/46",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "Suspense 10/7/43",
+          "show": "Suspense 7/7/43",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "Suspense 6/15/44",
+          "show": "Michael Shayne 4/2/45",
           "episode": ""
         },
         {
           "time": "3:30 AM",
-          "show": "X Minus One 12/28/55",
+          "show": "The Black Museum with Orson Welles 10/21/52",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "X Minus One 2/6/57",
-          "episode": ""
-        },
-        {
-          "time": "4:00 AM",
-          "show": "Have Gun Will Travel 68th",
+          "show": "My Favorite Husband (Hour)",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Debut Episode 11/23/58",
+          "show": "Liz Sells Dresses 10/16/48",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "In An Evil Time 5/24/59",
+          "show": "Liz's Birthday 11/25/50",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "The Lady 8/16/59",
+          "show": "Peter Chambers 7/13/54",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Gunsmoke 3/7/53",
+          "show": "Mr. & Mrs. North 1950s",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Fred Allen Show (Hour) From June 21st, 1939 Lum and Abner (1/2 Hr) From Oct. 17th, 1948",
+          "show": "[THEME] Ezra Stone Birthday Spcl Aldrich Family Episodes",
+          "episode": ""
+        },
+        {
+          "time": "6:00 AM",
+          "show": "10/28/48 & 12/9/48",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "Alan Young Show 8/28/45",
+          "show": "Escape Outer Limit 2/7/50",
+          "episode": ""
+        },
+        {
+          "time": "7:00 AM",
+          "show": "Susp - Vial Of Death 5/18/53",
           "episode": ""
         },
         {
@@ -1760,192 +1765,172 @@
         },
         {
           "time": "8:00 AM",
-          "show": "Harris & Faye 12/23/51",
+          "show": "Red Skelton Show 12/15/42",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Burns & Allen 12/23/40 Pt 1",
+          "show": "Jack Benny 12/12/37 Pt 1",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "Nero Wolfe 1/26/51",
+          "show": "The Chase 5/31/53",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "The Saint 11/26/50",
+          "show": "Night Beat 5/8/52",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Thanksgiving Comedy",
+          "show": "Whitfield Connor's B-Day",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "Great Gildersleeve 11/16/41",
+          "show": "Inheritance 5/16/54",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "Red Skelton Show 11/19/50",
+          "show": "Suspense 6/22/54",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "Father Knows Best 11/26/53",
+          "show": "Crime Classics 6/22/53",
           "episode": ""
         },
         {
           "time": "12:00 PM",
-          "show": "The Life Of Riley 11/19/44",
+          "show": "The Unexpected 9/19/48",
           "episode": ""
         },
         {
           "time": "12:00 PM",
-          "show": "Thanksgiving Comedy",
+          "show": "Rex Stout's Nero Wolfe",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "The Aldrich Family 11/25/48",
+          "show": "Calculated Risk 1/19/51",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Jack Benny Prgm 11/21/43",
+          "show": "Hasty Will 3/2/51",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Jack Benny Prgm 11/27/46",
+          "show": "Slight Case Of Perjury 4/6/51",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "Jeff Regan 11/20/48",
+          "show": "Frontier Fighters 1935",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "Jimmy Durante 11/26/47",
+          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Mar. 1956",
           "episode": ""
         },
         {
-          "time": "2:30 PM",
-          "show": "Life Of Riley 11/25/49",
-          "episode": ""
-        },
-        {
-          "time": "3:00 PM",
-          "show": "Let George Do It 11/20/50",
-          "episode": ""
-        },
-        {
-          "time": "3:30 PM",
-          "show": "Ray Bradbury's \"Screaming",
+          "time": "2:00 PM",
+          "show": "The LaMarr Matter Larry Albert as Harry Nile From Nov. 18th, 2007",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Woman\" from 11/25/48",
-          "episode": ""
-        },
-        {
-          "time": "4:00 PM",
-          "show": "Thanksgiving Comedies",
+          "show": "Colgate Sports News 89th From 4/17/43 & 1/4/46",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Harris & Faye 11/19/50",
+          "show": "Jack Carson Show 2/12/47",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Our Miss Brooks 11/19/50",
+          "show": "Harris & Faye Show 11/30/52",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Father Knows Best 11/22/51",
+          "show": "Fibber McGee/Molly 6/13/44",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Abbott & Costello 11/25/43",
-          "episode": ""
-        },
-        {
-          "time": "6:00 PM",
-          "show": "Thanksgiving Comedy",
+          "show": "Two Hours Of Suspense",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Honest Harold 11/22/50",
+          "show": "10 Grand(Lucille Ball)6/22/44",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "The Aldrich Family 1952",
+          "show": "Pasteboard Box 1/17/46",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Abbott & Costello 11/25/48",
+          "show": "My Dear Niece 1/24/46",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "My Fave Husband 3/4/49",
+          "show": "Phobia 6/26/47",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "[THEME] Bob Readick Birthday",
-          "episode": ""
-        },
-        {
-          "time": "8:00 PM",
-          "show": "Suspense 11/6/60",
+          "show": "Mysterious Traveler 83rd",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "Y.T. Johnny Dollar 2/12/61",
+          "show": "Most Famous...11/20/51",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "Broadway's My Beat 8/25/49",
+          "show": "Strange...World 2/19/52",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "Sherlock Holmes 1/13/47",
+          "show": "Man Who Vanished 7/6/48",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Harry Bartell in Escape's",
+          "show": "Strange Dr. Weird 1/2/45",
+          "episode": ""
+        },
+        {
+          "time": "10:00 PM",
+          "show": "Samuel Clemens Mark Twain",
           "episode": ""
         },
         {
           "time": "10:30 PM",
-          "show": "Owl Creek Bridge 12/10/47",
+          "show": "B-Day Ford Theatre (10/5/47)",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "Escape 3/28/48",
+          "show": "..Yankee/King Arthurs Court",
           "episode": ""
         },
         {
           "time": "11:30 PM",
-          "show": "Suspense 10/29/51",
+          "show": "\"Roughin' It\" 10/5/56",
           "episode": ""
         }
       ]
