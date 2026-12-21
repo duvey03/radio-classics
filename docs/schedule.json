@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-12-14",
-  "week_end": "2026-12-20",
-  "last_updated": "2026-12-20T16:21:13.602082Z",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "last_updated": "2026-12-21T20:28:17.591445Z",
   "schedule": [
     {
       "day": "Sunday",
@@ -9,202 +9,192 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "[THEME] Humphrey Bogart Birthday Bold Venture 1950s",
-          "episode": ""
-        },
-        {
-          "time": "12:00 AM",
-          "show": "Suspense 3/8/45",
+          "show": "Campbell Playhouse Orson Welles in Dickens'",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "on E. Bergen Show 9/12/43",
+          "show": "A Christmas Carol 12/23/38",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "on Bob Hope Show 6/3/41",
+          "show": "Exploring The Unknown 1947 Calling All Detectives 1940s",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Two Christmas Episodes Of Father Knows Best",
+          "show": "Fibber McGee & Molly from Dec. 24th, 1946",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "12/25/52 & 12/21/50",
+          "show": "Our Miss Brooks 12/31/50",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "StarsOverHollywood12/26/53",
+          "show": "The Aldrich Family 6/18/42",
           "episode": ""
         },
         {
           "time": "3:30 AM",
-          "show": "Grt Gildersleeve 12/15/48",
+          "show": "Harris & Faye 12/19/48",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Christmas Block",
+          "show": "Sherlock Holmes (12/24/45)",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Great Gildersleeve 12/21/41",
+          "show": "B. Rathbone & N. Bruce",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Red Skelton Show 12/24/50",
+          "show": "The Falcon 12/24/50",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "Jack Benny Show 12/24/39",
+          "show": "Gunsmoke 12/20/52",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Kraft Music Hall 12/14/44",
+          "show": "This Is Your FBI 12/21/51",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Christmas Dramas",
+          "show": "Dark Fantasy 12/26/41",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "Big Town 12/21/37",
+          "show": "Suspense Back For Christ-",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "Big Town 12/21/48",
+          "show": "mas w/ Peter Lorre 12/23/43",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "My Friend Irma 12/22/47",
+          "show": "Mysterious Traveler 12/25/51",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "The Aldrich Family 12/23/48",
+          "show": "Romance/Ranchos 12/24/41",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Suspense 12/20/45",
+          "show": "Gildy- Harold Peary 12/22/48",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "The Whistler 12/25/49",
+          "show": "Gildy - W Waterman 12/16/53",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "Let George Do It 12/25/50",
+          "show": "Jack Benny Prgm 12/21/52",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Night Beat 12/21/51",
+          "show": "Couple Next Door 12/25/58",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Two Christmas Episodes Of My Favorite Husband",
+          "show": "Stan Freberg \"Dragnet\"",
+          "episode": ""
+        },
+        {
+          "time": "10:00 AM",
+          "show": "Phil Harris & Alice Faye from Dec. 21st, 1952",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "12/16/29 & 12/23/49",
+          "show": "Jack Benny Prgm 12/26/43",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "Fibber McGee/Molly 12/24/46",
+          "show": "Fibber McGee/Molly 12/23/41",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "Alan Young Show 12/20/46",
+          "show": "My Friend Irma 12/20/48",
           "episode": ""
         },
         {
           "time": "12:00 PM",
-          "show": "[THEME] Lew Ayres Birthday",
-          "episode": ""
-        },
-        {
-          "time": "12:00 PM",
-          "show": "Dr. Kildare 2/8/50",
+          "show": "Four Christmas Episodes From The Jack Benny Program from",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Dr. Kildare 7/13/50",
+          "show": "12/2/51 - 12/7/52",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Damon Runyon 6/12/51",
-          "episode": ""
-        },
-        {
-          "time": "1:30 PM",
-          "show": "The Whistler 4/10/49",
+          "show": "12/5/54- 12/11/38",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "Two From Dragnet",
+          "show": "The Whistler 12/24/50",
+          "episode": ""
+        },
+        {
+          "time": "2:30 PM",
+          "show": "Suspense (Cave) 12/22/55 w/ Dick Beals Billy Chapin",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "\"Big Check\" 8/31/50",
+          "show": "Family Theatre 12/11/47",
           "episode": ""
         },
         {
           "time": "3:30 PM",
-          "show": "\"Big Rod\" 3/16/54",
+          "show": "Family Theatre 12/19/51",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "The Lineup 7/22/52",
-          "episode": ""
-        },
-        {
-          "time": "4:00 PM",
-          "show": "Candy Matson 12/18/50",
+          "show": "Family Theatre's (12/21/49)",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Broadway's My Beat 7/24/50",
-          "episode": ""
-        },
-        {
-          "time": "4:30 PM",
-          "show": "Johnny Dollar 12/20/59",
+          "show": "\"The Littlest Angel\"",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Lights Out 12/22/37",
+          "show": "Charlie McCarthy 12/24/44",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Nero Wolfe 12/22/50",
+          "show": "Harris & Faye 12/18/49",
+          "episode": ""
+        },
+        {
+          "time": "6:00 PM",
+          "show": "Red Skelton 12/19/51",
           "episode": ""
         },
         {
@@ -214,52 +204,62 @@
         },
         {
           "time": "6:00 PM",
-          "show": "Burns & Allen 12/23/43 Pt 2",
+          "show": "Red Skelton Show 1/1/46",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Suspense 12/23/56",
+          "show": "Suspense 12/28/58",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "Broadway's My Beat 9/29/51",
+          "show": "Candy Matson 12/19/49",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Escape \"Macao\" 7/18/51",
+          "show": "Great Gildersleeve 12/24/47",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "[THEME] Irene Dunne's Birthday",
+          "show": "Broadway Is My Beat From Dec 15th, 1951",
           "episode": ""
         },
         {
-          "time": "8:00 PM",
-          "show": "Lux Radio's (6/13/38)",
+          "time": "8:30 PM",
+          "show": "The Man Called X 12/23/50",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "\"Theodora Goes Wild\"",
+          "show": "Favorite Story 12/24/49",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "Screen Director's 2/13/49",
+          "show": "Gunsmoke 12/23/56",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Sept '56 Curse/Kamoshek Matter with Bob Bailey Adv. Of Harry Nile 12/14 2014",
+          "show": "Escape 12/24/47",
           "episode": ""
         },
         {
           "time": "10:30 PM",
-          "show": "Abe Burrows Show",
+          "show": "Harry Nile 12/21 2008 Voyage Of The",
+          "episode": ""
+        },
+        {
+          "time": "11:00 PM",
+          "show": "Scarlet Queen 12/24/47",
+          "episode": ""
+        },
+        {
+          "time": "11:30 PM",
+          "show": "Suspense 12/21/58",
           "episode": ""
         }
       ]
@@ -270,147 +270,112 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Rogue's Gallery 12/20/45",
-          "episode": ""
-        },
-        {
-          "time": "12:00 AM",
-          "show": "Murder at Midnight 12/23/46",
-          "episode": ""
-        },
-        {
-          "time": "12:30 AM",
-          "show": "Philip Marlowe 5/23/50",
+          "show": "Lux Radio's (3/25/40)",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "Sherlock Holmes 3/14/48",
+          "show": "\"Remember The Night\" Stanwyck/MacMurray",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Let George Do It 7/26/48 Starring Bob Bailey",
+          "show": "Jack Benny Prgm 12/14/51",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "[THEME] Lew Ayres Birthday",
+          "show": "Scrn Gld-Blue Bird 12/24/39",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Dr. Kildare 2/8/50",
+          "show": "Four Christmas Episodes From The Jack Benny Program from",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "Dr. Kildare 7/13/50",
+          "show": "12/2/51 - 12/7/52",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "Damon Runyon 6/12/51",
-          "episode": ""
-        },
-        {
-          "time": "3:30 AM",
-          "show": "The Whistler 4/10/49",
+          "show": "12/5/54- 12/11/38",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "[THEME] Cathy Lewis Birthday",
-          "episode": ""
-        },
-        {
-          "time": "4:00 AM",
-          "show": "Suspense 4/25/46",
+          "show": "Sherlock Holmes 3/13/55",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Suspense 7/13/54",
+          "show": "Jack Benny Prgm 12/25/38",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "My Friend Irma 12/1/47",
+          "show": "Damon Runyon Theatre's Dancin' Dan's Christmas",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "My Friend Irma 12/15/47",
+          "show": "Fibber McGee 12/20/49",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "[THEME] Humphrey Bogart Birthday Bold Venture 1950s",
-          "episode": ""
-        },
-        {
-          "time": "6:00 AM",
-          "show": "Suspense 3/8/45",
+          "show": "Campbell Playhouse Orson Welles in Dickens'",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "on E. Bergen Show 9/12/43",
+          "show": "A Christmas Carol 12/23/38",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "on Bob Hope Show 6/3/41",
+          "show": "Exploring The Unknown 1947 Calling All Detectives 1940s",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Richard Widmark B-Day",
+          "show": "Dragnet (12/22/53)",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Molle Mystery 5/30/47",
+          "show": "\"The Big Little Jesus\" Harry Nile 12/25 2005",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "Suspense 10/26/50",
+          "show": "Texas Rangers 12/23/51",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Suspense 4/19/54",
+          "show": "Family Theatre 12/14/49",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Inner Sanctum 12/6/44",
-          "episode": ""
-        },
-        {
-          "time": "10:00 AM",
-          "show": "Two With Edmund Gwenn",
+          "show": "Sherlock Holmes from Dec. 25th 2005",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "Miracle 34th Street 12/23/49",
+          "show": "Suspense-Dog Star 12/25/57",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "A Christmas Carol 12/22/51",
+          "show": "Red Skelton Show 12/17/50",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "Radio City Play 12/25/49",
-          "episode": ""
-        },
-        {
-          "time": "12:00 PM",
-          "show": "Gunsmoke 12/22/57",
+          "show": "Fibber McGee 12/15/42",
           "episode": ""
         },
         {
@@ -420,137 +385,127 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Theatre Romance 12/24/45",
+          "show": "Red Skelton Show 12/24/50",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Couple Next Door 1/5/59",
+          "show": "Lum and Abner 8/12/43",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Broadway's My Beat 9/29/51",
+          "show": "Candy Matson 12/19/49",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Escape \"Macao\" 7/18/51",
+          "show": "Great Gildersleeve 12/24/47",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "[THEME] Irene Dunne's Birthday",
+          "show": "Broadway Is My Beat From Dec 15th, 1951",
           "episode": ""
         },
         {
-          "time": "2:00 PM",
-          "show": "Lux Radio's (6/13/38)",
+          "time": "2:30 PM",
+          "show": "The Man Called X 12/23/50",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "\"Theodora Goes Wild\"",
+          "show": "Favorite Story 12/24/49",
           "episode": ""
         },
         {
           "time": "3:30 PM",
-          "show": "Screen Director's 2/13/49",
+          "show": "Gunsmoke 12/23/56",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Crime Classics From April 14th, 1954",
+          "show": "Johnny Dollar 12/23/56",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Abe Burrows Show",
-          "episode": ""
-        },
-        {
-          "time": "4:30 PM",
-          "show": "Suspense 9/21/53",
+          "show": "\"Missing Mouse Matter\"",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Broadway's My Beat 11/8/52",
+          "show": "Broadway...Beat 12/24/49",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Bold Venture 1950s",
+          "show": "Suspense  12/13/55",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Four From Gunsmoke",
+          "show": "Johnny Dollar 12/22/57",
+          "episode": ""
+        },
+        {
+          "time": "6:00 PM",
+          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Dec 1955 Bob Bailey In The",
+          "episode": ""
+        },
+        {
+          "time": "6:00 PM",
+          "show": "The Nick Shurn Matter",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "\"Jaliscoe\" 5/10/52",
-          "episode": ""
-        },
-        {
-          "time": "7:00 PM",
-          "show": "\"Blood Money\" 3/27/54",
-          "episode": ""
-        },
-        {
-          "time": "7:30 PM",
-          "show": "\"Claustrophobia\" 6/26/54",
+          "show": "Bob Hope Show 12/24/46",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "\"Obie Tater\" 8/30/54",
-          "episode": ""
-        },
-        {
-          "time": "8:00 PM",
-          "show": "Lillian Randolph B-Day",
+          "show": "Corwin's Plot To (12/19/44)",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "Gildersleeve 12/17/44",
+          "show": "Overthrow Christmas",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "Our Miss Brooks 12/25/49",
+          "show": "Johnny Dollar 12/24/49",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "Burns & Allen 12/21/43",
+          "show": "Dragnet 12/20/51",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Abbott & Costello 12/23/48",
+          "show": "Honest Harold 12/20/50",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Dan Dailey In Suspense",
+          "show": "Jimmy Durante Show with Rose Marie 12/24/48",
           "episode": ""
         },
         {
           "time": "10:30 PM",
-          "show": "Six Feet Under 4/13/50",
+          "show": "Story Of Silent Night 12/23/56",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "Over/Bounding Main 9/14/50",
+          "show": "Roy Rogers Show 12/25/52",
           "episode": ""
         },
         {
           "time": "11:30 PM",
-          "show": "More From Suspense 1/2/47",
+          "show": "Lights Out 12/22/37",
           "episode": ""
         }
       ]
@@ -561,137 +516,142 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Candy Matson 12/18/50",
-          "episode": ""
-        },
-        {
-          "time": "12:00 AM",
-          "show": "Mystery Is My Hobby 1945",
+          "show": "Family Theatre's (12/21/49)",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Johnny Dollar 12/20/59",
+          "show": "\"The Littlest Angel\"",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "Lights Out 12/22/37",
+          "show": "Charlie McCarthy 12/24/44",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Nero Wolfe 12/22/50",
+          "show": "Harris & Faye 12/18/49",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Sydney Greenstreet BDay Three In A Row From New Adv Of Nero Wolfe",
+          "show": "Red Skelton 12/19/51",
+          "episode": ""
+        },
+        {
+          "time": "2:00 AM",
+          "show": "\"It's A Wonderful Life\" J. Stewart D. Reed",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "12/8/50, 12/15/50, 3/9/51",
+          "show": "on Lux Radio from 3/10/47",
           "episode": ""
         },
         {
-          "time": "3:00 AM",
-          "show": "Police Headquarters 1932",
+          "time": "3:30 AM",
+          "show": "A Christmas Carol 12/24/53",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Christmas Dramas",
+          "show": "Miracle.34th Street 12/21/50",
+          "episode": ""
+        },
+        {
+          "time": "4:00 AM",
+          "show": "Dark Fantasy 12/26/41",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Big Town 12/21/37",
+          "show": "Suspense Back For Christ-",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Big Town 12/21/48",
+          "show": "mas w/ Peter Lorre 12/23/43",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "My Friend Irma 12/22/47",
+          "show": "Mysterious Traveler 12/25/51",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "The Aldrich Family 12/23/48",
+          "show": "Romance/Ranchos 12/24/41",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Two From Suspense",
+          "show": "Bob Hope Show 12/25/53",
+          "episode": ""
+        },
+        {
+          "time": "6:30 AM",
+          "show": "Fibber McGee 12/18/45",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "w/ Katina Paxinou (4/6/44)",
+          "show": "Susp-Dennis Day 12/21/50",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "w/ Betty Grable (4/21/49)",
+          "show": "Susp-Greer Garson 12/21/53",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Dragnet Big Joke 5/10/53",
+          "show": "Stan Freberg \"Grn Christmas\"",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Sam Spade 8/7/49",
+          "show": "Burns & Allen (12/25/47)",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Broadway's My Beat 2/3/50",
-          "episode": ""
-        },
-        {
-          "time": "8:30 AM",
-          "show": "Dr. Kildare 12/29/50",
+          "show": "Jane Wyman Fills In",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "The Green Hornet 8/1/39",
+          "show": "Fibber McGee 12/19/44",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Escape's Judgment Day At",
+          "show": "Jack Benny Prgm 12/18/49",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Crippled Deer 6/24/54",
+          "show": "Harry Nile 12/8/2013",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Two From Dragnet",
+          "show": "The Whistler 12/24/50",
+          "episode": ""
+        },
+        {
+          "time": "10:30 AM",
+          "show": "Suspense (Cave) 12/22/55 w/ Dick Beals Billy Chapin",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "\"Big Check\" 8/31/50",
+          "show": "Family Theatre 12/11/47",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "\"Big Rod\" 3/16/54",
-          "episode": ""
-        },
-        {
-          "time": "12:00 PM",
-          "show": "The Lineup 7/22/52",
+          "show": "Family Theatre 12/19/51",
           "episode": ""
         },
         {
@@ -701,137 +661,132 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Jack Benny Program 12/21/52",
+          "show": "This Is My Best 12/19/44",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Broadway's My Beat 7/24/50",
-          "episode": ""
-        },
-        {
-          "time": "12:30 PM",
-          "show": "Mary Foster, Editor's..1940s",
+          "show": "Mary Foster, Editor's…1940s",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Rocky Jordan 5/29/49",
+          "show": "Christmas/Injunction 12/21/41",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Johnny Dollar 2/10/50",
+          "show": "Twas NiteChristmas 12/25/49",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "Suspense 12/20/45",
+          "show": "Gildy- Harold Peary 12/22/48",
           "episode": ""
         },
         {
           "time": "2:30 PM",
-          "show": "The Whistler 12/25/49",
+          "show": "Gildy - W Waterman 12/16/53",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "Let George Do It 12/25/50",
+          "show": "Jack Benny Prgm 12/21/52",
           "episode": ""
         },
         {
           "time": "3:30 PM",
-          "show": "Night Beat 12/21/51",
+          "show": "Couple Next Door 12/25/58",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Philco Radio Time with Bing Crosby 12/24/47",
+          "show": "Stan Freberg \"Dragnet\"",
+          "episode": ""
+        },
+        {
+          "time": "4:00 PM",
+          "show": "Cavalcade Of America",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Burns & Allen 1/9/47",
+          "show": "Christmas Show 12/25/44",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Harris & Faye 12/23/51",
+          "show": "Family Theatre 12/23/53",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Red Skelton Show 12/24/46",
+          "show": "Life With Luigi 12/21/48",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Columbia Workshop's",
+          "show": "Guest Star 12/25/49",
+          "episode": ""
+        },
+        {
+          "time": "6:00 PM",
+          "show": "Family Theater 12/17/52",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Miracle/Manhattan 12/21/41",
+          "show": "Theater Of Romance's",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "Damon Runyon 12/23/49",
+          "show": "\"The Messiah\" 12/24/45",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Hallmark Play 12/16/48",
+          "show": "Fibber McGee  12/23/47",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Suspense Yuletide..12/17/61",
+          "show": "Kraft Music Hall 12/21/44",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "[THEME] Jeff Chandler Birthday",
-          "episode": ""
-        },
-        {
-          "time": "8:00 PM",
-          "show": "Michael Shayne 8/6/48",
+          "show": "Texas Rangers 12/24/50",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "Suspense 3/31/57",
+          "show": "Have Gun, Will Trav..12/21/58",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "Frontier Town 11/7/52",
+          "show": "The Six Shooter 12/20/53",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "Our Miss Brooks 3/25/51",
+          "show": "Truth Or Consequences from Dec. 20th, 1947",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Marlene Dietrich Special",
+          "show": "Richard Diamond 12/24/49",
           "episode": ""
         },
         {
           "time": "10:30 PM",
-          "show": "Suspense 2/16/50",
+          "show": "This Is Your FBI 12/21/50",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "On Duffy's Tavern 3/2/49",
-          "episode": ""
-        },
-        {
-          "time": "11:30 PM",
-          "show": "Escape 4/23/49",
+          "show": "Grand Central Station 1949 \"A Miracle For Christmas\" Sherlock Holmes 12/23 2001",
           "episode": ""
         }
       ]
@@ -842,142 +797,142 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Christmas Block",
-          "episode": ""
-        },
-        {
-          "time": "12:00 AM",
-          "show": "Inner Sanctum 12/6/44",
+          "show": "Sherlock Holmes (12/24/45)",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Great Gildersleeve 12/21/41",
+          "show": "B. Rathbone & N. Bruce",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "Red Skelton Show 12/24/50",
+          "show": "The Falcon 12/24/50",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Jack Benny Show 12/24/39",
+          "show": "Gunsmoke 12/20/52",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Kraft Music Hall 12/14/44",
+          "show": "This Is Your FBI 12/21/51",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "The Life Of Riley 12/17/44",
+          "show": "The Life Of Riley (12/27/47)",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "Jack Benny Prgm 12/20/53",
+          "show": "A TV Set For Christmas",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "Fibber McGee/Molly 12/21/43",
+          "show": "Burns & Allen 12/22/42",
           "episode": ""
         },
         {
           "time": "3:30 AM",
-          "show": "Abbott & Costello 12/23/48",
+          "show": "Mr. President 12/25/49",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Dan Dailey In Suspense",
+          "show": "\"Green Pastures\" 12/22/41",
+          "episode": ""
+        },
+        {
+          "time": "4:00 AM",
+          "show": "Jimmy Durante Show with Rose Marie 12/24/48",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Six Feet Under 4/13/50",
+          "show": "Story Of Silent Night 12/23/56",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Over/Bounding Main 9/14/50",
+          "show": "Roy Rogers Show 12/25/52",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "More From Suspense 1/2/47",
+          "show": "Lights Out 12/22/37",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Murder at Midnight 12/23/46",
-          "episode": ""
-        },
-        {
-          "time": "6:00 AM",
-          "show": "Two Christmas Episodes Of My Favorite Husband",
+          "show": "Phil Harris & Alice Faye from Dec. 21st, 1952",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "12/16/29 & 12/23/49",
+          "show": "Jack Benny Prgm 12/26/43",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "Fibber McGee/Molly 12/24/46",
+          "show": "Fibber McGee/Molly 12/23/41",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "Alan Young Show 12/20/46",
+          "show": "My Friend Irma 12/20/48",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Crime Classics From April 14th, 1954",
+          "show": "Johnny Dollar 12/23/56",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Suspense 9/21/53",
+          "show": "\"Missing Mouse Matter\"",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "Broadway's My Beat 11/8/52",
+          "show": "Broadway...Beat 12/24/49",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Bold Venture 1950s",
+          "show": "Suspense  12/13/55",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Lillian Randolph B-Day",
+          "show": "Johnny Dollar 12/22/57",
+          "episode": ""
+        },
+        {
+          "time": "10:00 AM",
+          "show": "Corwin's Plot To (12/19/44)",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "Gildersleeve 12/17/44",
+          "show": "Overthrow Christmas",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "Our Miss Brooks 12/25/49",
+          "show": "Johnny Dollar 12/24/49",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "Burns & Allen 12/21/43",
+          "show": "Dragnet 12/20/51",
           "episode": ""
         },
         {
           "time": "12:00 PM",
-          "show": "Abbott & Costello 12/23/48",
+          "show": "Honest Harold 12/20/50",
           "episode": ""
         },
         {
@@ -987,112 +942,122 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Life Of Riley 12/27/47",
+          "show": "Man Called X 12/23/50",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Superman 11/26/47 Pt 24",
+          "show": "Superman 12/4/46 Pt 1",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Dr. Sixgun 12/19/54",
+          "show": "Dennis Day Show 12/25/46",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Charlie McCarthy 12/19/48",
+          "show": "The Life Of Riley 12/24/44",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Sept '56 Curse/Kamoshek Matter with Bob Bailey Adv. Of Harry Nile 12/14 2014",
+          "show": "Escape 12/24/47",
+          "episode": ""
+        },
+        {
+          "time": "2:30 PM",
+          "show": "Harry Nile 12/21 2008 Voyage Of The",
+          "episode": ""
+        },
+        {
+          "time": "3:00 PM",
+          "show": "Scarlet Queen 12/24/47",
+          "episode": ""
+        },
+        {
+          "time": "3:30 PM",
+          "show": "Suspense 12/21/58",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Two Christmas Episodes Of Father Knows Best",
+          "show": "Fibber McGee & Molly from Dec. 24th, 1946",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "12/25/52 & 12/21/50",
+          "show": "Our Miss Brooks 12/31/50",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "StarsOverHollywood12/26/53",
+          "show": "The Aldrich Family 6/18/42",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "Grt Gildersleeve 12/15/48",
+          "show": "Harris & Faye 12/19/48",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Two With Edmund Gwenn",
+          "show": "Sherlock Holmes from Dec. 25th 2005",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Miracle 34th Street 12/23/49",
+          "show": "Suspense-Dog Star 12/25/57",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "A Christmas Carol 12/22/51",
+          "show": "Red Skelton Show 12/17/50",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Radio City Play 12/25/49",
+          "show": "Fibber McGee 12/15/42",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Gunsmoke 12/22/57",
-          "episode": ""
-        },
-        {
-          "time": "8:00 PM",
-          "show": "Rogue's Gallery 12/20/45",
-          "episode": ""
-        },
-        {
-          "time": "8:30 PM",
-          "show": "Philip Marlowe 5/23/50",
+          "show": "Lux Radio's (3/25/40)",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "Sherlock Holmes 3/14/48",
+          "show": "\"Remember The Night\" Stanwyck/MacMurray",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "Let George Do It 7/26/48 Starring Bob Bailey",
+          "show": "Jack Benny Prgm 12/14/51",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Richard Widmark B-Day",
+          "show": "Scrn Gld-Blue Bird 12/24/39",
+          "episode": ""
+        },
+        {
+          "time": "10:00 PM",
+          "show": "Dragnet (12/22/53)",
           "episode": ""
         },
         {
           "time": "10:30 PM",
-          "show": "Molle Mystery 5/30/47",
+          "show": "\"The Big Little Jesus\" Harry Nile 12/25 2005",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "Suspense 10/26/50",
+          "show": "Texas Rangers 12/23/51",
           "episode": ""
         },
         {
           "time": "11:30 PM",
-          "show": "Suspense 4/19/54",
+          "show": "Family Theatre 12/14/49",
           "episode": ""
         }
       ]
@@ -1103,152 +1068,137 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Sam Spade 8/7/49",
+          "show": "Burns & Allen (12/25/47)",
           "episode": ""
         },
         {
           "time": "12:00 AM",
-          "show": "Dragnet Big Joke 5/10/53",
+          "show": "Stan Freberg \"Grn Christmas\"",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Dr. Kildare 12/29/50",
-          "episode": ""
-        },
-        {
-          "time": "12:30 AM",
-          "show": "Broadway's My Beat 2/3/50",
+          "show": "Jane Wyman Fills In",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "The Green Hornet 8/1/39",
+          "show": "Fibber McGee 12/19/44",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Escape's Judgment Day At",
+          "show": "Jack Benny Prgm 12/18/49",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Crippled Deer 6/24/54",
+          "show": "Harry Nile 12/8/2013",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Suspense 12/20/45",
+          "show": "Gildy- Harold Peary 12/22/48",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "The Whistler 12/25/49",
+          "show": "Gildy - W Waterman 12/16/53",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "Let George Do It 12/25/50",
+          "show": "Jack Benny Prgm 12/21/52",
           "episode": ""
         },
         {
           "time": "3:30 AM",
-          "show": "Night Beat 12/21/51",
+          "show": "Couple Next Door 12/25/58",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "[THEME] Irene Dunne's Birthday",
+          "show": "Stan Freberg \"Dragnet\"",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Lux Radio's (6/13/38)",
+          "show": "Broadway Is My Beat From Dec 15th, 1951",
+          "episode": ""
+        },
+        {
+          "time": "4:30 AM",
+          "show": "The Man Called X 12/23/50",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "\"Theodora Goes Wild\"",
+          "show": "Favorite Story 12/24/49",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "Screen Director's 2/13/49",
+          "show": "Gunsmoke 12/23/56",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Four From Gunsmoke",
+          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Dec 1955 Bob Bailey In The",
+          "episode": ""
+        },
+        {
+          "time": "6:00 AM",
+          "show": "The Nick Shurn Matter",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "Abe Burrows Show",
-          "episode": ""
-        },
-        {
-          "time": "6:30 AM",
-          "show": "\"Jaliscoe\" 5/10/52",
-          "episode": ""
-        },
-        {
-          "time": "7:00 AM",
-          "show": "\"Blood Money\" 3/27/54",
-          "episode": ""
-        },
-        {
-          "time": "7:30 AM",
-          "show": "\"Claustrophobia\" 6/26/54",
+          "show": "Bob Hope Show 12/24/46",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "\"Obie Tater\" 8/30/54",
-          "episode": ""
-        },
-        {
-          "time": "8:00 AM",
-          "show": "[THEME] Cathy Lewis Birthday",
-          "episode": ""
-        },
-        {
-          "time": "8:00 AM",
-          "show": "Suspense 4/25/46",
+          "show": "Sherlock Holmes 3/13/55",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Suspense 7/13/54",
+          "show": "Jack Benny Prgm 12/25/38",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "My Friend Irma 12/1/47",
+          "show": "Damon Runyon Theatre's Dancin' Dan's Christmas",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "My Friend Irma 12/15/47",
+          "show": "Fibber McGee 12/20/49",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Candy Matson 12/18/50",
+          "show": "Family Theatre's (12/21/49)",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "Johnny Dollar 12/20/59",
+          "show": "\"The Littlest Angel\"",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "Lights Out 12/22/37",
+          "show": "Charlie McCarthy 12/24/44",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "Nero Wolfe 12/22/50",
+          "show": "Harris & Faye 12/18/49",
+          "episode": ""
+        },
+        {
+          "time": "12:00 PM",
+          "show": "Red Skelton 12/19/51",
           "episode": ""
         },
         {
@@ -1258,127 +1208,122 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Gunsmoke 12/20/52",
+          "show": "Lights Out 12/22/37",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Chandu Magician 12/15/48",
+          "show": "Chandu Magician 12/16/48",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Broadway's My Beat 9/29/51",
+          "show": "Candy Matson 12/19/49",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Escape \"Macao\" 7/18/51",
+          "show": "Great Gildersleeve 12/24/47",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "[THEME] Jeff Chandler Birthday",
-          "episode": ""
-        },
-        {
-          "time": "2:00 PM",
-          "show": "Michael Shayne 8/6/48",
+          "show": "Texas Rangers 12/24/50",
           "episode": ""
         },
         {
           "time": "2:30 PM",
-          "show": "Suspense 3/31/57",
+          "show": "Have Gun, Will Trav..12/21/58",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "Frontier Town 11/7/52",
+          "show": "The Six Shooter 12/20/53",
           "episode": ""
         },
         {
           "time": "3:30 PM",
-          "show": "Our Miss Brooks 3/25/51",
+          "show": "Truth Or Consequences from Dec. 20th, 1947",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "[THEME] Lew Ayres Birthday",
-          "episode": ""
-        },
-        {
-          "time": "4:00 PM",
-          "show": "Dr. Kildare 2/8/50",
+          "show": "Four Christmas Episodes From The Jack Benny Program from",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Dr. Kildare 7/13/50",
+          "show": "12/2/51 - 12/7/52",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Damon Runyon 6/12/51",
-          "episode": ""
-        },
-        {
-          "time": "5:30 PM",
-          "show": "The Whistler 4/10/49",
+          "show": "12/5/54- 12/11/38",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Christmas Dramas",
+          "show": "Dark Fantasy 12/26/41",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Big Town 12/21/37",
+          "show": "Suspense Back For Christ-",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "Big Town 12/21/48",
+          "show": "mas w/ Peter Lorre 12/23/43",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "My Friend Irma 12/22/47",
+          "show": "Mysterious Traveler 12/25/51",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "The Aldrich Family 12/23/48",
+          "show": "Romance/Ranchos 12/24/41",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Sydney Greenstreet BDay Three In A Row From New Adv Of Nero Wolfe",
+          "show": "\"It's A Wonderful Life\" J. Stewart D. Reed",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "12/8/50, 12/15/50, 3/9/51",
+          "show": "on Lux Radio from 3/10/47",
           "episode": ""
         },
         {
-          "time": "9:00 PM",
-          "show": "Police Headquarters 1932",
+          "time": "9:30 PM",
+          "show": "A Christmas Carol 12/24/53",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Two From Suspense",
+          "show": "Miracle.34th Street 12/21/50",
+          "episode": ""
+        },
+        {
+          "time": "10:00 PM",
+          "show": "Bob Hope Show 12/25/53",
+          "episode": ""
+        },
+        {
+          "time": "10:30 PM",
+          "show": "Fibber McGee 12/18/45",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "w/ Katina Paxinou (4/6/44)",
+          "show": "Susp-Dennis Day 12/21/50",
           "episode": ""
         },
         {
           "time": "11:30 PM",
-          "show": "w/ Betty Grable (4/21/49)",
+          "show": "Susp-Greer Garson 12/21/53",
           "episode": ""
         }
       ]
@@ -1389,122 +1334,137 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Two Christmas Episodes Of My Favorite Husband",
-          "episode": ""
-        },
-        {
-          "time": "12:00 AM",
-          "show": "The Lineup 7/22/52",
+          "show": "Phil Harris & Alice Faye from Dec. 21st, 1952",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "12/16/29 & 12/23/49",
-          "episode": ""
-        },
-        {
-          "time": "12:30 AM",
-          "show": "Broadway's My Beat 7/24/50",
+          "show": "Jack Benny Prgm 12/26/43",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "Fibber McGee/Molly 12/24/46",
+          "show": "Fibber McGee/Molly 12/23/41",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Alan Young Show 12/20/46",
+          "show": "My Friend Irma 12/20/48",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Sept '56 Curse/Kamoshek Matter with Bob Bailey Adv. Of Harry Nile 12/14 2014",
+          "show": "Escape 12/24/47",
+          "episode": ""
+        },
+        {
+          "time": "2:30 AM",
+          "show": "Harry Nile 12/21 2008 Voyage Of The",
+          "episode": ""
+        },
+        {
+          "time": "3:00 AM",
+          "show": "Scarlet Queen 12/24/47",
+          "episode": ""
+        },
+        {
+          "time": "3:30 AM",
+          "show": "Suspense 12/21/58",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Columbia Workshop's",
+          "show": "Family Theater 12/17/52",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Miracle/Manhattan 12/21/41",
+          "show": "Theater Of Romance's",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Damon Runyon 12/23/49",
+          "show": "\"The Messiah\" 12/24/45",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "Hallmark Play 12/16/48",
+          "show": "Fibber McGee  12/23/47",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Suspense Yuletide..12/17/61",
+          "show": "Kraft Music Hall 12/21/44",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Philco Radio Time with Bing Crosby 12/24/47",
+          "show": "Cavalcade Of America",
           "episode": ""
         },
         {
           "time": "6:30 AM",
-          "show": "Burns & Allen 1/9/47",
+          "show": "Christmas Show 12/25/44",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "Harris & Faye 12/23/51",
+          "show": "Family Theatre 12/23/53",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "Red Skelton Show 12/24/46",
+          "show": "Life With Luigi 12/21/48",
           "episode": ""
         },
         {
           "time": "8:00 AM",
-          "show": "Two Christmas Episodes Of Father Knows Best",
+          "show": "Guest Star 12/25/49",
+          "episode": ""
+        },
+        {
+          "time": "8:00 AM",
+          "show": "Fibber McGee & Molly from Dec. 24th, 1946",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "12/25/52 & 12/21/50",
+          "show": "Our Miss Brooks 12/31/50",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "StarsOverHollywood12/26/53",
+          "show": "The Aldrich Family 6/18/42",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Grt Gildersleeve 12/15/48",
+          "show": "Harris & Faye 12/19/48",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "The Life Of Riley 12/17/44",
+          "show": "The Life Of Riley (12/27/47)",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "Jack Benny Prgm 12/20/53",
+          "show": "A TV Set For Christmas",
           "episode": ""
         },
         {
           "time": "11:00 AM",
-          "show": "Fibber McGee/Molly 12/21/43",
+          "show": "Burns & Allen 12/22/42",
           "episode": ""
         },
         {
           "time": "11:30 AM",
-          "show": "Abbott & Costello 12/23/48",
+          "show": "Mr. President 12/25/49",
+          "episode": ""
+        },
+        {
+          "time": "12:00 PM",
+          "show": "\"Green Pastures\" 12/22/41",
           "episode": ""
         },
         {
@@ -1514,132 +1474,117 @@
         },
         {
           "time": "12:00 PM",
-          "show": "Charlie McCarthy 12/24/44",
+          "show": "Jack Benny Prgm 12/20/53",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Johnny Dollar 9/3/56",
+          "show": "Johnny Dollar 9/4/56 Pt 2",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Rocky Jordan 5/29/49",
+          "show": "Christmas/Injunction 12/21/41",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Johnny Dollar 2/10/50",
+          "show": "Twas NiteChristmas 12/25/49",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "Christmas Block",
+          "show": "Sherlock Holmes (12/24/45)",
           "episode": ""
         },
         {
           "time": "2:30 PM",
-          "show": "Great Gildersleeve 12/21/41",
+          "show": "B. Rathbone & N. Bruce",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "Red Skelton Show 12/24/50",
+          "show": "The Falcon 12/24/50",
           "episode": ""
         },
         {
           "time": "3:30 PM",
-          "show": "Jack Benny Show 12/24/39",
+          "show": "Gunsmoke 12/20/52",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Kraft Music Hall 12/14/44",
+          "show": "This Is Your FBI 12/21/51",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Dan Dailey In Suspense",
+          "show": "Jimmy Durante Show with Rose Marie 12/24/48",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Six Feet Under 4/13/50",
+          "show": "Story Of Silent Night 12/23/56",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "Over/Bounding Main 9/14/50",
+          "show": "Roy Rogers Show 12/25/52",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "More From Suspense 1/2/47",
+          "show": "Lights Out 12/22/37",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Murder at Midnight 12/23/46",
-          "episode": ""
-        },
-        {
-          "time": "6:00 PM",
-          "show": "Marlene Dietrich Special",
+          "show": "Richard Diamond 12/24/49",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Suspense 2/16/50",
+          "show": "This Is Your FBI 12/21/50",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "On Duffy's Tavern 3/2/49",
-          "episode": ""
-        },
-        {
-          "time": "7:30 PM",
-          "show": "Escape 4/23/49",
+          "show": "Grand Central Station 1949 \"A Miracle For Christmas\" Sherlock Holmes 12/23 2001",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Mystery Is My Hobby 1945",
-          "episode": ""
-        },
-        {
-          "time": "8:00 PM",
-          "show": "[THEME] Humphrey Bogart Birthday Bold Venture 1950s",
-          "episode": ""
-        },
-        {
-          "time": "8:00 PM",
-          "show": "Suspense 3/8/45",
+          "show": "Campbell Playhouse Orson Welles in Dickens'",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "on E. Bergen Show 9/12/43",
+          "show": "A Christmas Carol 12/23/38",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "on Bob Hope Show 6/3/41",
+          "show": "Exploring The Unknown 1947 Calling All Detectives 1940s",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Two From Dragnet",
+          "show": "The Whistler 12/24/50",
+          "episode": ""
+        },
+        {
+          "time": "10:30 PM",
+          "show": "Suspense (Cave) 12/22/55 w/ Dick Beals Billy Chapin",
           "episode": ""
         },
         {
           "time": "11:00 PM",
-          "show": "\"Big Check\" 8/31/50",
+          "show": "Family Theatre 12/11/47",
           "episode": ""
         },
         {
           "time": "11:30 PM",
-          "show": "\"Big Rod\" 3/16/54",
+          "show": "Family Theatre 12/19/51",
           "episode": ""
         }
       ]
@@ -1650,102 +1595,87 @@
       "slots": [
         {
           "time": "12:00 AM",
-          "show": "Two With Edmund Gwenn",
-          "episode": ""
-        },
-        {
-          "time": "12:00 AM",
-          "show": "\"Obie Tater\" 8/30/54",
+          "show": "Sherlock Holmes from Dec. 25th 2005",
           "episode": ""
         },
         {
           "time": "12:30 AM",
-          "show": "Miracle 34th Street 12/23/49",
+          "show": "Suspense-Dog Star 12/25/57",
           "episode": ""
         },
         {
           "time": "1:00 AM",
-          "show": "A Christmas Carol 12/22/51",
+          "show": "Red Skelton Show 12/17/50",
           "episode": ""
         },
         {
           "time": "1:30 AM",
-          "show": "Radio City Play 12/25/49",
+          "show": "Fibber McGee 12/15/42",
           "episode": ""
         },
         {
           "time": "2:00 AM",
-          "show": "Gunsmoke 12/22/57",
-          "episode": ""
-        },
-        {
-          "time": "2:00 AM",
-          "show": "Richard Widmark B-Day",
+          "show": "Dragnet (12/22/53)",
           "episode": ""
         },
         {
           "time": "2:30 AM",
-          "show": "Molle Mystery 5/30/47",
+          "show": "\"The Big Little Jesus\" Harry Nile 12/25 2005",
           "episode": ""
         },
         {
           "time": "3:00 AM",
-          "show": "Suspense 10/26/50",
+          "show": "Texas Rangers 12/23/51",
           "episode": ""
         },
         {
           "time": "3:30 AM",
-          "show": "Suspense 4/19/54",
+          "show": "Family Theatre 12/14/49",
           "episode": ""
         },
         {
           "time": "4:00 AM",
-          "show": "Inner Sanctum 12/6/44",
-          "episode": ""
-        },
-        {
-          "time": "4:00 AM",
-          "show": "Lillian Randolph B-Day",
+          "show": "Corwin's Plot To (12/19/44)",
           "episode": ""
         },
         {
           "time": "4:30 AM",
-          "show": "Gildersleeve 12/17/44",
+          "show": "Overthrow Christmas",
           "episode": ""
         },
         {
           "time": "5:00 AM",
-          "show": "Our Miss Brooks 12/25/49",
+          "show": "Johnny Dollar 12/24/49",
           "episode": ""
         },
         {
           "time": "5:30 AM",
-          "show": "Burns & Allen 12/21/43",
+          "show": "Dragnet 12/20/51",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Abbott & Costello 12/23/48",
+          "show": "Honest Harold 12/20/50",
           "episode": ""
         },
         {
           "time": "6:00 AM",
-          "show": "Rogue's Gallery 12/20/45",
-          "episode": ""
-        },
-        {
-          "time": "6:30 AM",
-          "show": "Philip Marlowe 5/23/50",
+          "show": "Lux Radio's (3/25/40)",
           "episode": ""
         },
         {
           "time": "7:00 AM",
-          "show": "Sherlock Holmes 3/14/48",
+          "show": "\"Remember The Night\" Stanwyck/MacMurray",
           "episode": ""
         },
         {
           "time": "7:30 AM",
-          "show": "Let George Do It 7/26/48 Starring Bob Bailey",
+          "show": "Jack Benny Prgm 12/14/51",
+          "episode": ""
+        },
+        {
+          "time": "8:00 AM",
+          "show": "Scrn Gld-Blue Bird 12/24/39",
           "episode": ""
         },
         {
@@ -1755,177 +1685,172 @@
         },
         {
           "time": "8:00 AM",
-          "show": "Jack Carson Show 12/18/46",
+          "show": "Philip Marlowe 12/31/49",
           "episode": ""
         },
         {
           "time": "8:30 AM",
-          "show": "Burns & Allen 12/23/43 Pt 1",
+          "show": "Young Widder Brown 6/8/50",
           "episode": ""
         },
         {
           "time": "9:00 AM",
-          "show": "Dr. Sixgun 12/19/54",
+          "show": "Dennis Day Show 12/25/46",
           "episode": ""
         },
         {
           "time": "9:30 AM",
-          "show": "Charlie McCarthy 12/19/48",
+          "show": "The Life Of Riley 12/24/44",
           "episode": ""
         },
         {
           "time": "10:00 AM",
-          "show": "Sydney Greenstreet BDay Three In A Row From New Adv Of Nero Wolfe",
+          "show": "\"It's A Wonderful Life\" J. Stewart D. Reed",
           "episode": ""
         },
         {
           "time": "10:30 AM",
-          "show": "12/8/50, 12/15/50, 3/9/51",
+          "show": "on Lux Radio from 3/10/47",
           "episode": ""
         },
         {
-          "time": "11:00 AM",
-          "show": "Police Headquarters 1932",
-          "episode": ""
-        },
-        {
-          "time": "12:00 PM",
-          "show": "[THEME] Jeff Chandler Birthday",
+          "time": "11:30 AM",
+          "show": "A Christmas Carol 12/24/53",
           "episode": ""
         },
         {
           "time": "12:00 PM",
-          "show": "Michael Shayne 8/6/48",
+          "show": "Miracle.34th Street 12/21/50",
+          "episode": ""
+        },
+        {
+          "time": "12:00 PM",
+          "show": "Texas Rangers 12/24/50",
           "episode": ""
         },
         {
           "time": "12:30 PM",
-          "show": "Suspense 3/31/57",
+          "show": "Have Gun, Will Trav..12/21/58",
           "episode": ""
         },
         {
           "time": "1:00 PM",
-          "show": "Frontier Town 11/7/52",
+          "show": "The Six Shooter 12/20/53",
           "episode": ""
         },
         {
           "time": "1:30 PM",
-          "show": "Our Miss Brooks 3/25/51",
+          "show": "Truth Or Consequences from Dec. 20th, 1947",
           "episode": ""
         },
         {
           "time": "2:00 PM",
-          "show": "Two From Suspense",
+          "show": "Bob Hope Show 12/25/53",
+          "episode": ""
+        },
+        {
+          "time": "2:30 PM",
+          "show": "Fibber McGee 12/18/45",
           "episode": ""
         },
         {
           "time": "3:00 PM",
-          "show": "w/ Katina Paxinou (4/6/44)",
+          "show": "Susp-Dennis Day 12/21/50",
           "episode": ""
         },
         {
           "time": "3:30 PM",
-          "show": "w/ Betty Grable (4/21/49)",
+          "show": "Susp-Greer Garson 12/21/53",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "Dragnet Big Joke 5/10/53",
+          "show": "Stan Freberg \"Grn Christmas\"",
           "episode": ""
         },
         {
           "time": "4:00 PM",
-          "show": "[THEME] Cathy Lewis Birthday",
-          "episode": ""
-        },
-        {
-          "time": "4:00 PM",
-          "show": "Suspense 4/25/46",
+          "show": "Sherlock Holmes 3/13/55",
           "episode": ""
         },
         {
           "time": "4:30 PM",
-          "show": "Broadway's My Beat 2/3/50",
-          "episode": ""
-        },
-        {
-          "time": "4:30 PM",
-          "show": "Suspense 7/13/54",
+          "show": "Jack Benny Prgm 12/25/38",
           "episode": ""
         },
         {
           "time": "5:00 PM",
-          "show": "My Friend Irma 12/1/47",
+          "show": "Damon Runyon Theatre's Dancin' Dan's Christmas",
           "episode": ""
         },
         {
           "time": "5:30 PM",
-          "show": "My Friend Irma 12/15/47",
+          "show": "Fibber McGee 12/20/49",
           "episode": ""
         },
         {
           "time": "6:00 PM",
-          "show": "Sam Spade 8/7/49",
+          "show": "Burns & Allen (12/25/47)",
           "episode": ""
         },
         {
           "time": "6:30 PM",
-          "show": "Dr. Kildare 12/29/50",
+          "show": "Jane Wyman Fills In",
           "episode": ""
         },
         {
           "time": "7:00 PM",
-          "show": "The Green Hornet 8/1/39",
+          "show": "Fibber McGee 12/19/44",
           "episode": ""
         },
         {
           "time": "7:30 PM",
-          "show": "Escape's Judgment Day At",
+          "show": "Jack Benny Prgm 12/18/49",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Crippled Deer 6/24/54",
+          "show": "Harry Nile 12/8/2013",
           "episode": ""
         },
         {
           "time": "8:00 PM",
-          "show": "Crime Classics From April 14th, 1954",
+          "show": "Johnny Dollar 12/23/56",
           "episode": ""
         },
         {
           "time": "8:30 PM",
-          "show": "Suspense 9/21/53",
+          "show": "\"Missing Mouse Matter\"",
           "episode": ""
         },
         {
           "time": "9:00 PM",
-          "show": "Broadway's My Beat 11/8/52",
+          "show": "Broadway...Beat 12/24/49",
           "episode": ""
         },
         {
           "time": "9:30 PM",
-          "show": "Bold Venture 1950s",
+          "show": "Suspense  12/13/55",
           "episode": ""
         },
         {
           "time": "10:00 PM",
-          "show": "Four From Gunsmoke",
+          "show": "Johnny Dollar 12/22/57",
+          "episode": ""
+        },
+        {
+          "time": "10:00 PM",
+          "show": "[THEME] Yours Truly, Johnny Dollar Marathon Dec 1955 Bob Bailey In The",
+          "episode": ""
+        },
+        {
+          "time": "10:00 PM",
+          "show": "The Nick Shurn Matter",
           "episode": ""
         },
         {
           "time": "10:30 PM",
-          "show": "\"Jaliscoe\" 5/10/52",
-          "episode": ""
-        },
-        {
-          "time": "11:00 PM",
-          "show": "\"Blood Money\" 3/27/54",
-          "episode": ""
-        },
-        {
-          "time": "11:30 PM",
-          "show": "\"Claustrophobia\" 6/26/54",
+          "show": "Bob Hope Show 12/24/46",
           "episode": ""
         }
       ]
